@@ -1,4 +1,6 @@
 # Google Hotels MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-huynhtanan-google-hotels-mcp-00d31fd7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-huynhtanan-google-hotels-mcp-00d31fd7)
+
 
 > **New blog post:** [Add Google Hotels to Claude Desktop as an MCP server](https://dev.to/huynhtanan/add-google-hotels-to-claude-desktop-as-an-mcp-server-2-minute-setup-1m00) — 2-minute install walk-through for Claude Desktop and Claude Code.
 
